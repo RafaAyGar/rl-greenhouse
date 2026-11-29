@@ -1,0 +1,7 @@
+I’m developing “rl-greenhouse,” an educational and portfolio project on reinforcement learning with partial observations. The central question is **when is it worth paying for a more accurate measurement before deciding whether to water?**
+
+The project is a simple greenhouse simulator. The soil’s actual moisture is represented by X levels and changes with watering and evaporation. At each step, the agent receives a free, noisy reading. It can use that reading to decide whether to water or pay for an exact measurement before deciding. The simulator tracks water use, plant stress, and measurement costs separately.
+
+I want to compare simple watering rules and periodic measurement schedules with tabular Q-learning agents that use different amounts of history. I also want to include a policy that can observe the true soil moisture as a benchmark. The main experiment varies the cost per measurement and tracks how measurement frequency, water use, plant stress, and total cost change.
+
+The project should run on a laptop CPU and be easy to reproduce and explain. The goal is to use plots and concrete example trajectories to show when a measurement changes the watering decision, how much previous observations help, and under what conditions a simple rule is enough.
